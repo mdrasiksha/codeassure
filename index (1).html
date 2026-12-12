@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CodeAssure – QA, Test Automation &amp; AI Testing for Global Teams</title>
+<meta name="description" content="CodeAssure is a remote QA and software consultancy. Mobile and web testing, Playwright test automation, AI and LLM testing, and AI agents for business automation for teams worldwide.">
+<meta property="og:title" content="CodeAssure – QA, Test Automation &amp; AI Testing">
+<meta property="og:description" content="Remote QA consultancy for global teams: test automation, AI and LLM testing, and AI agents for business automation.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+<style>
+:root{--bg:#f5f6f8;--surface:#fff;--ink:#0b1b3f;--mute:#4a5570;--line:#d9dde6;--teal:#0b8a83;--navy:#00214f;--on-navy:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#0a1226;--surface:#111b36;--ink:#eef1f7;--mute:#a4aec6;--line:#25314f;--teal:#2dd4c8;--navy:#2dd4c8;--on-navy:#06122b}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Poppins,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+a{color:inherit}
+header{padding:24px 0;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{font-weight:700;font-size:1.1rem;text-decoration:none}.logo span{color:var(--teal)}
+nav a{margin-left:18px;font-size:.88rem;color:var(--mute);text-decoration:none}
+nav a:hover{color:var(--ink)}
+.hero{padding:44px 0 36px}
+h1{font-size:clamp(2.1rem,6.5vw,3.4rem);line-height:1.1;margin:0 0 18px;font-weight:700;letter-spacing:-.025em;max-width:15em}
+.lead{color:var(--mute);font-size:1.08rem;max-width:36em;margin:0 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 24px;border-radius:8px;font-weight:600;text-decoration:none;font-size:.95rem}
+.btn.p{background:var(--navy);color:var(--on-navy)}
+.btn.s{border:1.5px solid var(--line)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.facts{display:flex;gap:10px 28px;flex-wrap:wrap;margin:32px 0 0;padding:18px 0 0;border-top:1px solid var(--line);color:var(--mute);font-size:.9rem}
+.facts b{color:var(--ink)}
+section{padding:44px 0}
+h2{font-size:1.55rem;margin:0 0 8px;letter-spacing:-.01em}
+.sub{color:var(--mute);margin:0 0 28px;max-width:38em}
+.report{background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.case{display:grid;grid-template-columns:28px 1fr;gap:2px 12px;padding:18px 22px;border-bottom:1px solid var(--line)}
+.case:last-child{border-bottom:0}
+.tick{color:var(--teal);font-weight:700;font-size:1.1rem;line-height:1.5}
+.case h3{margin:0;font-size:1.05rem}
+.case p{margin:4px 0 0;color:var(--mute);font-size:.93rem;grid-column:2}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:22px;display:flex;flex-direction:column}
+.card h3{margin:0 0 4px;font-size:1.1rem}
+.tag{color:var(--teal);font-size:.82rem;font-weight:600;margin:0 0 10px}
+.card p{color:var(--mute);font-size:.93rem;margin:0 0 16px}
+.card a.go{margin-top:auto;font-weight:600;font-size:.92rem;color:var(--teal)}
+.steps{counter-reset:s;display:grid;gap:14px;padding:0;margin:0;list-style:none}
+.steps li{counter-increment:s;display:grid;grid-template-columns:36px 1fr;gap:12px}
+.steps li::before{content:counter(s);width:32px;height:32px;border-radius:50%;background:var(--navy);color:var(--on-navy);display:grid;place-items:center;font-weight:600;font-size:.9rem}
+.steps b{display:block}.steps span{color:var(--mute);font-size:.93rem}
+.contact{background:var(--navy);color:var(--on-navy);border-radius:14px;padding:38px 28px;margin:20px 0 40px}
+.contact h2{margin-bottom:10px}
+.contact p{margin:0 0 22px;opacity:.92;max-width:34em}
+.contact .btn.p{background:var(--on-navy);color:var(--navy)}
+.contact .btn.s{border-color:currentColor}
+footer{color:var(--mute);font-size:.82rem;padding:0 0 36px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="logo" href="#top">Code<span>Assure</span></a>
+  <nav><a href="#services">Services</a><a href="#products">Products</a><a href="#process">Process</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main id="top">
+<div class="hero">
+  <h1>Ship software that works, in every market.</h1>
+  <p class="lead">CodeAssure is an independent QA and software consultancy. I help product teams around the world find defects before users do, automate testing, and put AI to work in their business.</p>
+  <div class="btns">
+    <a class="btn p" href="https://wa.me/919019724050?text=Hi%20Mohamed%2C%20I%20found%20CodeAssure%20online%20and%20would%20like%20to%20discuss%20a%20project.">Discuss your project</a>
+    <a class="btn s" href="#products">See my tools</a>
+  </div>
+  <div class="facts">
+    <span><b>10+ years</b> in test automation</span>
+    <span><b>Fintech &amp; banking</b> app experience</span>
+    <span><b>Remote</b> for teams in any time zone</span>
+  </div>
+</div>
+
+<section id="services">
+  <h2>Services</h2>
+  <p class="sub">Pick one service or combine them. Engagements can start small and scale with your release schedule.</p>
+  <div class="report" role="list">
+    <div class="case" role="listitem"><span class="tick" aria-hidden="true">✓</span><h3>Mobile &amp; web app testing</h3><p>Functional, exploratory and regression testing on real devices and browsers, with bug reports your developers can act on right away.</p></div>
+    <div class="case" role="listitem"><span class="tick" aria-hidden="true">✓</span><h3>Test automation</h3><p>Playwright, Selenium and Appium suites for UI, mobile and API, running in your CI pipeline so every build gets checked.</p></div>
+    <div class="case" role="listitem"><span class="tick" aria-hidden="true">✓</span><h3>AI &amp; LLM testing</h3><p>Evaluation of chatbots and AI features for wrong answers, unsafe output and behaviour that shifts between releases.</p></div>
+    <div class="case" role="listitem"><span class="tick" aria-hidden="true">✓</span><h3>AI agents for business automation</h3><p>Custom agents that take over repetitive back-office and QA workflows, built around the way your team already works.</p></div>
+    <div class="case" role="listitem"><span class="tick" aria-hidden="true">✓</span><h3>Software tools development</h3><p>Focused internal tools and SaaS utilities that remove manual work from your team.</p></div>
+  </div>
+</section>
+
+<section id="products">
+  <h2>Tools I’ve built and shipped</h2>
+  <p class="sub">Live products, not slide decks. Try them yourself.</p>
+  <div class="grid">
+    <div class="card"><h3>TestPilot AI</h3><p class="tag">Test data and test case generation</p><p>Turns a requirement, user story or bug report into edge-case test data and test cases, with export to Jira, JSON, CSV or Excel.</p><a class="go" href="https://www.testpilotai.app/" target="_blank" rel="noopener">Open TestPilot AI ↗</a></div>
+    <div class="card"><h3>Flaky Test Analyzer</h3><p class="tag">Test failure intelligence</p><p>Upload JUnit XML reports or Playwright traces to spot flaky tests, failure patterns and likely root causes. No account needed. Built for Playwright and pytest.</p><a class="go" href="https://ai-test-failure-flaky-root-cause.onrender.com/" target="_blank" rel="noopener">Open Flaky Test Analyzer ↗</a></div>
+    <div class="card"><h3>GST Smart</h3><p class="tag">Invoicing for Indian businesses</p><p>Free online GST invoice generator with automatic CGST, SGST and IGST calculations and instant PDF download.</p><a class="go" href="https://gstsmart.com/" target="_blank" rel="noopener">Open GST Smart ↗</a></div>
+  </div>
+</section>
+
+<section id="process">
+  <h2>How an engagement works</h2>
+  <p class="sub">Clear steps, so you know what happens and when.</p>
+  <ol class="steps">
+    <li><div><b>Scope</b><span>You share the app, the release dates and your biggest risks. I propose what to test and how.</span></div></li>
+    <li><div><b>Test</b><span>I test and automate against agreed priorities, reporting issues as I find them rather than at the end.</span></div></li>
+    <li><div><b>Hand over</b><span>You receive a clear summary, the automation code and documentation your team can keep using.</span></div></li>
+  </ol>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Let’s talk about your release</h2>
+  <p>Tell me what you’re building and when it ships. I’ll reply with how I’d approach testing it.</p>
+  <div class="btns">
+    <a class="btn p" href="https://wa.me/919019724050?text=Hi%20Mohamed%2C%20I%20found%20CodeAssure%20online%20and%20would%20like%20to%20discuss%20a%20project.">Message on WhatsApp</a>
+    <a class="btn s" href="mailto:team.codeassure@gmail.com?subject=Project%20enquiry%20for%20CodeAssure">Email me</a>
+    <a class="btn s" href="https://www.linkedin.com/in/mohamed-rasik-9766957a" target="_blank" rel="noopener">Connect on LinkedIn</a>
+  </div>
+</section>
+</main>
+
+<footer>© CodeAssure. Founded by Mohamed Rasik. Bengaluru, India. Working remotely with teams worldwide. Email team.codeassure@gmail.com. WhatsApp +91 90197 24050.</footer>
+</div>
+</body>
+</html>
